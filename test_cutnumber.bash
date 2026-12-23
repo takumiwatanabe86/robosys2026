@@ -13,9 +13,6 @@ res=0
 out=$(echo 1234 | ./cutnumber)
 [ "${out}" = "1200" ] || ng "$LINENO"
 
-[ "${res}" = 0 ] && echo OK
-exit "$res"
-
 # 10の位で丸めるテスト
 out=$(echo 1234 | ./cutnumber -p 1)
 [ "${out}" = "1230" ] || ng "$LINENO"
@@ -46,3 +43,6 @@ expected=$(printf "1200\n5700")
 out=$(seq 1 5 | ./cutnumber -p 0)
 expected=$(printf "1\n2\n3\n4\n5")
 [ "${out}" = "${expected}" ] || ng "$LINENO"
+
+[ "${res}" = 0 ] && echo OK
+exit "$res"
