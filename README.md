@@ -1,22 +1,7 @@
 # robosys2026
-このリポジトリはロボットシステム学の授業で使用するリポジトリです。
 
-## plusコマンド
 ![test](https://github.com/takumiwatanabe86/robosys2026/actions/workflows/test.yml/badge.svg)
-
-標準入力から読み込んだ数字を足し合わせて出力するコマンドです。
-
-使用例
-
-```bash
-$ seq 5 | ./plus
-```
-
-実行結果：
-
-```text
-15
-```
+このリポジトリはロボットシステム学の授業で使用するリポジトリです。
 
 ## cutnumberコマンド
 
@@ -138,10 +123,9 @@ $ cd robosys2026
 
 ## テスト方法
 
-plusコマンドとcutnumberコマンドのテストは、以下のコマンドで実行できます。
+cutnumberコマンドのテストは、以下のコマンドで実行できます。
 
 ```bash
-$ bash test.bash
 $ bash test_cutnumber.bash
 ```
 
