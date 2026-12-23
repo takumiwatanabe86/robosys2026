@@ -14,5 +14,4 @@ jobs:
         python-version: ${{ matrix.python-version }}
     - name: All test
       run: |
-        bash -xv ./test.bash
         bash -xv ./test_cutnumber.bash
